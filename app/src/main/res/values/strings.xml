@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Hamza Method</string>
+    <string name="title_home">Pro Video Studio</string>
+    <string name="title_settings">Encoding Settings</string>
+    <string name="btn_apply_hamza">Apply Hamza Method</string>
+    <string name="folder_name">Hamza Method</string>
+</resources>
