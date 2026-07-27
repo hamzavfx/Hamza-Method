@@ -17,13 +17,13 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Build with Gradle
-        uses: gradle/gradle-build-action@v3
-        with:
-          arguments: assembleDebug
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v3
 
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
+      - name: Build with Gradle
+        uses: gradle/actions/setup-gradle@v3
         with:
-          name: app-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          gradle-version: wrapper
+
+      - name: Build Debug APK
+        run: gradle assembleDebug
